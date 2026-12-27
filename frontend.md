@@ -1,4 +1,10 @@
 # Frontend performace
+Basically there are 2 types when it comes to frontend performace:
+1. loading: How quickly a page becomes usable
+2. runtime: How smooth does it run while the user interacts with it
+
+## Metrics to measure performance
+
 ### images
 the silent thieves of memory <br>
 In react, SVGs imported as react components gets converted into React/JavaScript code during build and bundled directly into your JS chunk. so it results in increase of chunk size and you cannot lazy load react component based SVGs
